@@ -1,0 +1,9 @@
+C:\code\timer-windows\bin\Debug\net8.0-windows\TimerApp.exe
+C:\code\timer-windows\bin\Debug\net8.0-windows\TimerApp.dll
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.AssemblyInfoInputs.cache
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.AssemblyInfo.cs
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.csproj.CoreCompileInputs.cache
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.dll
+C:\code\timer-windows\obj\Debug\net8.0-windows\refint\TimerApp.dll
+C:\code\timer-windows\obj\Debug\net8.0-windows\TimerApp.pdb
